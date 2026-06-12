@@ -1,0 +1,94 @@
+/*
+ * Dynamic Classes Safelist for Tailwind CSS v4
+ * This file ensures all dynamically generated Tailwind classes are preserved in production builds
+ * using the new @source directive with brace expansion.
+ */
+
+@import "tailwindcss";
+
+/* RPS Color Classes - blue/yellow/red for different load levels */
+@source inline("text-{blue,yellow,red,green}-{400,500}");
+
+/* Icon color classes - comprehensive color palette for node icons */
+@source inline("text-{blue,purple,orange,yellow,red,green,gray,indigo,cyan,emerald,slate,violet,pink}-{400,500,600}");
+
+/* Dark mode text variants */
+@source inline("dark:text-{blue,yellow,red,green,gray,slate}-{300,400,500}");
+
+/* Background colors for status indicators */
+@source inline("bg-{blue,yellow,red,green}-{50,500,950}");
+
+/* Dark mode background variants with opacity */
+@source inline("dark:bg-{blue,yellow,red,green}-900/{20}");
+
+/* Component specific background colors with opacity */
+@source inline("bg-{blue,yellow,red,green}-950/{30}");
+
+/* Border colors */
+@source inline("border-{blue,yellow,red,green}-{200,500,800}");
+
+/* Ring colors for selection states */
+@source inline("ring-{blue,green,red}-{500}");
+@source inline("ring-2");
+
+/* Dark mode border variants */
+@source inline("dark:border-{blue,yellow,red,green}-800");
+
+/* Dynamic sizing classes used in components */
+@source inline("{w,h}-{2,4,5,6}");
+
+/* Dynamic text styles */
+@source inline("text-{lg,xl,xs,sm}");
+@source inline("font-{bold,semibold,mono}");
+
+/* Dynamic border radius */
+@source inline("rounded-{full,lg,sm}");
+
+/* Dynamic layout utilities */
+@source inline("{flex,items-center,justify-center}");
+
+/* Dynamic spacing */
+@source inline("p-{0,3,4}");
+
+/* Dynamic positioning */
+@source inline("{absolute,relative}");
+@source inline("-{top,right}-1");
+
+/* Transition and transform classes */
+@source inline("transition-{all,colors,transform}");
+@source inline("transform");
+@source inline("translate-{x,y}-1/2");
+@source inline("hover:scale-{110}");
+@source inline("active:scale-{105}");
+
+/* Dynamic border width */
+@source inline("border-2");
+
+/* Animation utilities */
+@source inline("animate-pulse");
+
+/* Custom animation classes defined in workflowAnimations.css */
+@source inline("{animated-edge,animated-edge-yellow,animated-edge-red}");
+@source inline("{node-glow-blue,node-glow-yellow,node-glow-red}");
+@source inline("{icon-node-glow-blue,icon-node-glow-yellow,icon-node-glow-red}");
+@source inline("pulse-dot");
+
+/* Canvas controls and dock navigation classes */
+@source inline("dock-navigation");
+@source inline("workflow-node");
+@source inline("workflow-header");
+@source inline("cursor-{grab,grabbing}");
+@source inline("transform-{gpu}");
+@source inline("scale-{50,75,100,125,150,200}");
+
+/* Shadow and hover effects */
+@source inline("shadow-{md,lg,xl,2xl}");
+@source inline("hover:shadow-{blue,green,red}-500/{50,60}");
+
+/* Gradient classes for ports */
+@source inline("bg-gradient-to-r");
+@source inline("from-{green,blue}-{500}");
+@source inline("to-{emerald,cyan}-{400}");
+
+/* Z-index classes */
+@source inline("z-{10,50}");
